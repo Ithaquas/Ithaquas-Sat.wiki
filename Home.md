@@ -1,0 +1,3 @@
+Welcome to the Ithaquas-Sat wiki!
+
+Here we should (**and we'll do**) post all the stuff we learn from our CanSat project, such as: GPS using, systems integration, Python and Arduino integration...
